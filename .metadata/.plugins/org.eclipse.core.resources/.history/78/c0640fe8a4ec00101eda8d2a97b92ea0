@@ -1,0 +1,5 @@
+package RegiLoginApp.entities;
+
+public class User {
+
+}

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Spring Boot Registration Login </title>
+</head>
+<body>
+<h2> Welcome to RegisterLogin project</h2>
+<a href  ="regPage">Register</a>
+
+<a href = "loginPage">Login</a>
+</body>
+</html>

@@ -1,0 +1,11 @@
+package RegiLoginApp.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import RegiLoginApp.entities.User;
+
+public interface UserRepository extends JpaRepository<User,Integer > {
+
+	void save(User user);
+
+}

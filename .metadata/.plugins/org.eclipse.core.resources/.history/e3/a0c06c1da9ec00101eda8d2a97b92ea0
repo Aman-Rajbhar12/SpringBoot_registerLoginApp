@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head xmlns:th="http://www.thymleaf.org">
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h2> Register here </h2>
+
+<form th:object="${user}">
+Name:<input type = "text" th:fied="*{name}"/> <br/> <br/>
+EmailId:<input type = "email" th:fied="*{email}"  /> <br/> <br/>
+password:<input type = "password" th:fied="*{password}" /> <br/> <br/>
+phone no:<input type = "text" th:fied="*{phoneno}"  /> <br/> <br/>
+<input type="submit" value="Regiter"/>
+</form>
+</body>
+</html>

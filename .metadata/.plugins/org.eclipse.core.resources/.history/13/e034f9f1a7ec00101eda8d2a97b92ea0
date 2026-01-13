@@ -1,0 +1,5 @@
+package RegiLoginApp.service;
+
+public interface userService {
+
+}

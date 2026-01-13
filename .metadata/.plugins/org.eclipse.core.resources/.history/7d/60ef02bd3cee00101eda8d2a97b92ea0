@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Login page</title>
+</head>
+<body>
+ 
+<h2>Login Here</h2>
+
+<div th:if = "errorMsg">
+<h3 style="color: red;" th:text = "${errorMsg}"></h3>
+</div>
+
+<form th:action="@{/loginPage}" th:object="${user}" method ="post">
+EmailId:<input type = "email" th:field="*{email}"  /> <br/> <br/>
+password:<input type = "password" th:field="*{password}" /> <br/> <br/>
+ <input type="submit" value="Login"/>
+</form>	
+
+<a href = "index.html">Home</a>
+&nbsp; &nbsp;&nbsp; &nbsp;
+<a href = "regPage">Register</a>
+</body>
+</html>

@@ -1,0 +1,11 @@
+package RegiLoginApp.service;
+
+import org.springframework.stereotype.Service;
+
+import RegiLoginApp.entities.User;
+
+
+public interface userService {
+
+	public boolean registerUser(User user);
+}
